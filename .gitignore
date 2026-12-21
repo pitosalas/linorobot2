@@ -1,1 +1,3 @@
 # repo-specific ignores
+# macOS Finder metadata: never useful in the repo
+.DS_Store
